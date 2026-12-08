@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Site</title>
+    <link rel="icon" type="image/x-icon" href="pfp.jpg">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+        }
+        img {
+            border-radius: 50%;
+        }
+        .header {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .profile-pic {
+            float: left;
+            margin-right: 20px;
+        }
+        .content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: left;
+        }
+        section {
+            padding: 20px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+            transition-duration: 0.4s;
+            cursor: pointer;
+        }
+        button:hover {
+  background-color: #1d77b3; /* Green */
+  color: white;
+}
+
+
+
+/* Media Queries */
+@media (max-width: 674px) {
+    img {
+        width: 115px;
+        height: 115px;
+    }
+
+    h1, h2, p, b, section {
+        font-size: 15px;
+    }
+
+
+     button {
+        width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    img {
+        width: 90px;
+        height: 90px;
+    }
+
+    h1, h2, p, b, section  {
+        font-size: 13px;
+    }
+
+    button {
+         width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    img {
+        width: 70px;
+        height: 70px;
+    }
+
+    h1, h2, p, b, section  {
+        font-size: 11px;
+    }
+
+    button {
+         width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+
+
+@media (max-width: 374px) {
+    img {
+        width: 50px;
+        height: 50px;
+    }
+
+    h1, h2, p, b, section  {
+        font-size: 8px;
+    }
+
+    button {
+         width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+
+@media (max-width: 320px) {
+    img {
+        width: 40px;
+        height: 40px;
+    }
+
+    h1, h2, p, b, section  {
+        font-size: 7px;
+    }
+
+    button {
+         width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 284px) {
+    img {
+        width: 40px;
+        height: 40px;
+    }
+
+    h1, h2, p, b, section  {
+        font-size: 6px;
+    }
+
+    button {
+         width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+
+@media (max-width: 254px) {
+    img {
+        width: 30px;
+        height: 30px;
+    }
+
+    h1, h2, p, b, section  {
+        font-size: 5px;
+    }
+
+    button {
+         width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+
+
+@media (max-width: 188px) {
+    img {
+        width: 20px;
+        height: 20px;
+    }
+
+    h1, h2, p, b, section  {
+        font-size: 4px;
+    }
+
+    button {
+         width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+
+@media (max-width: 152px) {
+    img {
+        width: 10px;
+        height: 10px;
+    }
+
+    h1, h2, p, b, section  {
+        font-size: 2px;
+    }
+
+    button {
+         width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 80px) {
+    img {
+        width: 10px;
+        height: 10px;
+    }
+
+    h1, h2, p, b, section  {
+        font-size: 0.9px;
+    }
+
+    button {
+         width: 70px;
+        height: 40px;
+        text-align: center;
+        font-size: 10px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Help Me Build a Resistance and Make the World a Better Place</h1>
+    </div>
+    <img src="pfp.jpg" alt="Profile Picture" class="profile-pic" width="150" height="150">
+    <div class="content">
+        <section>
+            <h2>Intro:</h2>
+            <p>I’m a revolutionary who’s stuck in an abusive family in a third world dictatorship. I need your help to assist me escape the abuse and the dictatorship so I can heal, recover and be able to achieve my goals on building a resistance network to free the world from tyranny, oppression, injustice, lies, propagandas, misinformation, deception and psyops, and to spread freedom, peace, justice, truth and goodness. And to also connect and survive together in these hard times while doing it. 
+I only need people who share my values and who sympathize with me. <br> <br>
+
+Read through my webpage to learn more about me and my cause.</p>
+        </section>
+        <p style="color:Tomato;" >WARNING: IF YOU ARE A COP, A GOVERNMENT WORKER, A SPY, AN ENEMY, OR ANYONE WHO’S LOYAL TO THE GOVERNMENTS AND THEIR TYRANNICAL REGIMES, DON’T EVER THINK ABOUT MESSING WITH ME BECAUSE YOU WILL GET CAUGHT AND YOU WILL GET WHAT YOU DESERVE I’M NOT PLAYING AND KARMA IS REAL AND IT WILL GET YOU. <br> <br> </p>
+         
+        <b>[I censored my name and my location in this writing because I can’t risk spies, enemies and people who are loyal to the dictatorship I’m living in to scam me, report me or waste my time. I only share these information with those I can trust.]</b>
+
+        <section>
+            <p>My name is [Censored] , that’s what I call myself, that’s the name I gave to myself. I’m a highly introverted empath who’s often quiet, shy and prefer silence and solitude. 
+I’m a victim of a life long narcissistic abuse and coercive control that left me traumatized and hurt.
+I’m a deep, free critical thinker who thinks outside of the box and the mainstream sphere, who’s also a conspiracy theorist/realist in my own balanced, realistic and beneficial way. Basically I use my brain and heart/intuition to come to a conclusion of truth or to that which makes sense. I do not believe and listen to most mainstream medias, entertainment, news, history, opinions and ideas because they’re mostly propagandas, lies, misinformation and psyops.
+I’m strongly against astrology, witchcraft, what they call “Tarot”, satanism and luciferianism and the likes.
+I’m a Muslim person who’s not extremist nor a progressive, I’m just moderate who follow the Quran and the Sunnah and I’m not affiliated with any Islamic sect. I do have a western mindset and personality in my own unique way. I’m against religious and political extremism. 
+I have anarchist, libertarian and voluntaryst values meaning that I’m an anti-government, military, big evil corporations, political parties, the justice system, education system, healthcare system, food industry, big pharma, surveillance, borders, flags, anthems, and the nation-state. 
+I’m not a communist, socialist, capitalist or any of that and I’m against all of these things. I simply support private property, charity and helping others voluntarily and I’m against interest and hoarding resources. I’m not one of those left-right-centrism political wings, liberals, conservatives, LGBTQ+, feminism, MAGA, nationalists, blind patriots, racists, tribalist, Nazis and Zionists and all of their alike and I’m against all of these things I mentioned and I do not support them. I’m a normal person who dislike piercings (other than normal simple ear piercings for women), tattoos in general, weird haircuts, weird ripped off clothes and nudity. I also dislike the suit and ties outfits because most people who affiliated with governments wear those and I’m an anarchist so yeah.
+I’m against drugs, alcohol including wine, weed, smoking/vaping and unhealthy eating.
+I’m also against harmful chemicals, synthetic ingredients and products.
+I’m a person who prefer modesty and humility, and who values honesty and sincerity.
+I’m someone who’s strictly privacy-focused meaning I do not show my picture or my voice on the internet because of facial and voice recognition identification technologies, if I wanted to use my voice or show my picture online I’d do it through a highly encrypted method and only with those I trust. I’m planning to never provide my biometric information to any corporation, company or government and to be very careful from facial recognition cameras in public.
+In consonance with my political beliefs and values that I mentioned, you can clearly guess that I do not abide by governments’ laws, which means that I do “illegal” things as long as they’re ethical and moral according to the theistic traditional Natural Law which I believe in, according to my religious laws, and according to my personal codes, and also as long as I stay safe and do not get caught. <br> <br> With all of that being said; I’m someone who’s awake, who see through the deception of governments and mainstream media, who see their oppression, tyranny and injustice and who’s very angry about it and have a very strong desire and urge to break free from it and live outside of it and also to fight it and abolish all of it and free other people and awaken them from the brainwashing and indoctrination they’ve been fed. So you could say that I’m a revolutionary and since I’m someone who deeply cares about helping others and establishing justice and punishing those who deserve it you can say that I’m a vigilante. I do believe that violence is not inherently bad but a double edged sword that can be used for good or evil, however, I’m someone who deeply care about the safety of innocents whether if it’s mental or physical and I do whatever I can to never harm an innocent person who does not deserve it or to cause chaos or to draw attention to myself and get compromised. In other words I emphasize on stealth, justice and safety a lot. I also abide by the theistic traditional Natural Law, voluntarysm, moral ethics, my personal codes and my religious laws. Which means that I’m on the gray area; I do things that are “illegal” or “crimes” according to the government, but not the things that are crimes according to that which I abide by, and I do not hurt innocent people who does not deserve it. Unlike the white area where one would abide by corrupt, unjust, tyrannical and immoral laws of the government or the black area that involves unethical, immoral things like harming innocents and more other evil things. <br> <br> So that’s what I dream about, that’s my life goal and mission, my purpose. Is to make the world a better place, to stop wars, corruption, tyranny, oppression, injustice and to establish peace, freedom, justice and spread truth and goodness. <br> <br> I’m looking to built a secret resistance group against the tyrannical regimes, oppression and injustice and also against falsehood, misinformation, propaganda, deception and psyops and to expose them and fight the oppressors, tyrants and the demonic narcissist dictators of this world. If you are interested in that please keep reading.   </p>
+        </section>
+         
+
+        <section>
+         <h2>More about me, my life and current situation:</h2>
+         <p>However, in order for me to achieve that and what I want I’m gonna need followers, supporters and allies who can help me make this happen. I can’t do it all alone considering my current situation which is being stuck in a third world dictatorship that’s filled with narcissists, abusive toxic bullies and my parents are one of them. I always wanted to leave this dictatorship since I was 11. I got nothing from here but abuse, bullying and mistreatment from everyone and even discrimination against me because I’m an introvert. Given who I am and how the population here is, I couldn’t integrate with them or get along with them, and they, their language, culture and every sign of them gives me trauma, panic attack, anxiety and depression. I never felt like home here, never felt like a citizen and never considered myself one. I’m against this dictatorship, its people, government, culture, language and everything about it. I reject my nationality, my heritage, my ethnicity, race and birth language because they’re all associated with trauma, and the people with these nationality, background and language are all evil and narcissistic and I’m not, I’m the black sheep so I basically decided to completely disassociate myself from them. I’m someone with western mindset, more like an American mindset and personality and I actually consider myself an American and I identify as one because I have traits similar to that of an American and also I feel attracted to America and the American culture and people and I feel like they’re my people and that the US is my home and I’ve always wanted to live there since I was very young. (However I’m an American in my own way, I’m an ally to the Native Americans and I’m against the USA and the colonizers and their crimes and I view American history in a different way.) I even reject my given name because it’s associated with trauma as well and I chose the name [censored] for myself and I use it online with trusted people that are close to me and all of them are westerners or Americans because these are one of the only people that I can consider allies and get along and integrate with, that’s the name I’ve chosen for myself and I’m willing to use it as my official name when I move to the west. So yeah given all of that which I mentioned I’m someone who was born in the wrong place, someone who doesn’t deserve to be born here, I was born in a place that I don’t belong to, I was born in an enemy territory and it’s my job to get out of it.
+My parents are one of the population of this dictatorship who’ve been abusing me verbally, emotionally and physically since birth until now when I’m 24 years old guy. They’re watching my every move and controlling every aspect of my life, they’re controlling when I wanna go outside or stay at home, they’re controlling my diet, my education and career, and now they’re seeking to control my sleeping time and force me to sleep at night which is the only time when I’m able to have some peace without them, think, focus, write or do anything beneficial and productive that could give me independence. They’re literally forcing me to live with them and forcing me to go outside with them every day to sabotage me to not let me stay at home alone and find peace and do something like looking for a way out online to leave them and be independent and cut ties and contact with such demons like them, also, I’m an introvert who thrive indoors and they’re ruining this for me.
+I tried to run away before when I was 22 but they bribed the police and tracked me down through cell towers and kidnapped me and forced me to live with them against my will using coercion, force and violence. They forced me into exorcism, and into a corrupt psychiatrist and into meds that makes me feel blurry and tired just to keep me living with them and they did all of that using the threat of violence. 
+They also conned me and forced me into a vocational school to waste my time using the threat of violence and to keep me stuck with them. I’m afraid I’ll lose my peace time at night and not be able to write or seek help online to rescue myself from their abuse and this dictatorship and move to the west to heal and start new life and begin to achieve my goals. I’m also afraid of being forced into a job I don’t like or want and will be enslaved into it because most jobs here doesn’t pay well. 
+The police in this country are corrupt, religious institutions and priests, people, and even the abuse hotlines won’t help and will side with the abusers that’s why I need help from some good westerner people online who sympathize with me and my cause and who would want to help me out.   </p>
+
+        </section>
+         
+        <section>
+        <h2>What do I need:</h2>
+        <p>All I need is someone to offer me rent, safehouses, jobs (in the west), emotional support, connections/contacts (in the west), or smuggling to the west via a boat and protection from immigration agents because the only way for me to get to the west is through “illegal” immigration. Any safe place in the west will do, the US will do but it’s risky because ICE is terrorizing the streets and kidnapping random people because of their skin color, so I’d prefer Canada for now. If it’s somewhere in Europe or the UK it’ll do as well but I can’t guarantee I’ll stay there long-term I’d only stay for months, make money and heal a little and then find a way to get to the US or Canada. After I move to US/Canada I’m gonna be focusing on fully healing and recovering from the abuse and then I’ll be making money and basically working toward achieving my goals and keep in contact with those who helped me or who wanna help me and support me in a secret encrypted group chat. I can fly to Haiti/Cuba and all I need is a smuggler to get me to the US, and if I can I’ll try to get to Canada but if not then I’ll try my best to stay in the US, be safe, survive and fight against Trump’s tyrannical regime and give freedom to the US. If someone is in a good place in Europe or the UK and can smuggle me there that’ll be great as well.</p>
+        <b>[There are so many things I haven’t mentioned like my methods of operation, plans and more of my beliefs and philosophies just for my safety and to avoid potential enemies and spies from trying to scam me or harm me. I will only share such things with those I can trust]</b>
+ 
+        <p>With all of that being said if you have any questions or just wanna talk or emotionally support me, offer me help or give me advice you can simply contact me and we’ll talk. 
+Feel free to donate to my crypto wallets if you want (Contact me to do that). <br> <br> My Session app ID to contact me at: 284028402948 <br> <br> <br></p>
+            <p style="color:Tomato;" >WARNING: IF YOU ARE A COP, A GOVERNMENT WORKER, A SPY, AN ENEMY, OR ANYONE WHO’S LOYAL TO THE GOVERNMENTS AND THEIR TYRANNICAL REGIMES, DON’T EVER THINK ABOUT MESSING WITH ME BECAUSE YOU WILL GET CAUGHT AND YOU WILL GET WHAT YOU DESERVE I’M NOT PLAYING AND KARMA IS REAL AND IT WILL GET YOU. 
+</p>
+        </section>
+
+
+        <!-- Add more sections as needed -->
+    </div>
+</div>
+
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})">Go to Top</button>
+
+<script>
+    // Ensure the button works across all browsers
+    document.querySelector('button').addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+</script>
+
+</body>
+</html>
